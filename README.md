@@ -1,1 +1,2 @@
 "# projectkusova" 
+PROJECT CREATED ON QT CREATOR
