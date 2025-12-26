@@ -1,0 +1,17 @@
+<RCC>
+    <qresource prefix="/new/resources1">
+        <file alias="fone1">test2foneorderwindow.jpg</file>
+        <file>designorderwindow2.jpg</file>
+    </qresource>
+    <qresource prefix="/recources2">
+        <file>testbgeditprd1.jpg</file>
+        <file>editorbg2.jpg</file>
+    </qresource>
+    <qresource prefix="/gesignhistorypages">
+        <file>designhistory1.jpg</file>
+    </qresource>
+    <qresource prefix="/adminwindowpanel">
+        <file>windowadminpanel23.jpg</file>
+        <file>windowadminpanel33.jpg</file>
+    </qresource>
+</RCC>

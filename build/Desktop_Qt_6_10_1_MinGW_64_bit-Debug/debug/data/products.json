@@ -1,0 +1,248 @@
+{
+    "321PIZDA": {
+        "calories": 321,
+        "catalog": "321",
+        "price": 321,
+        "stock": 321
+    },
+    "Американо123": {
+        "calories": 123,
+        "catalog": "Кава",
+        "price": 123,
+        "stock": 123
+    },
+    "Булочка з корицею": {
+        "calories": 280,
+        "catalog": "Випічка",
+        "price": 30,
+        "stock": 59
+    },
+    "Бургер з беконом": {
+        "calories": 820,
+        "catalog": "Бургери",
+        "price": 150,
+        "stock": 28
+    },
+    "Бургер класичний": {
+        "calories": 700,
+        "catalog": "Бургери",
+        "price": 120,
+        "stock": 35
+    },
+    "Бургер курячий": {
+        "calories": 680,
+        "catalog": "Бургери",
+        "price": 135,
+        "stock": 32
+    },
+    "Вода газована 0.5л": {
+        "calories": 0,
+        "catalog": "Напої",
+        "price": 22,
+        "stock": 280
+    },
+    "Вода негазована 0.5л": {
+        "calories": 0,
+        "catalog": "Напої",
+        "price": 20,
+        "stock": 300
+    },
+    "Еспресо": {
+        "calories": 3,
+        "catalog": "Кава",
+        "price": 30,
+        "stock": 100
+    },
+    "Капучино": {
+        "calories": 120,
+        "catalog": "Кава",
+        "price": 45,
+        "stock": 70
+    },
+    "Картопля по-селянськи": {
+        "calories": 420,
+        "catalog": "Закуски",
+        "price": 65,
+        "stock": 90
+    },
+    "Картопля фрі": {
+        "calories": 400,
+        "catalog": "Закуски",
+        "price": 60,
+        "stock": 100
+    },
+    "Кока-Кола 0.5л": {
+        "calories": 210,
+        "catalog": "Напої",
+        "price": 35,
+        "stock": 200
+    },
+    "Круасан з мигдалем": {
+        "calories": 330,
+        "catalog": "Випічка",
+        "price": 48,
+        "stock": 39
+    },
+    "Круасан з шоколадом": {
+        "calories": 320,
+        "catalog": "Випічка",
+        "price": 45,
+        "stock": 44
+    },
+    "Круасан класичний": {
+        "calories": 260,
+        "catalog": "Випічка",
+        "price": 40,
+        "stock": 49
+    },
+    "Лате": {
+        "calories": 150,
+        "catalog": "Кава",
+        "price": 50,
+        "stock": 65
+    },
+    "Лате ванільний": {
+        "calories": 185,
+        "catalog": "Кава",
+        "price": 55,
+        "stock": 60
+    },
+    "Лате карамельний": {
+        "calories": 190,
+        "catalog": "Кава",
+        "price": 55,
+        "stock": 60
+    },
+    "Маффін ванільний": {
+        "calories": 290,
+        "catalog": "Випічка",
+        "price": 35,
+        "stock": 39
+    },
+    "Маффін шоколадний": {
+        "calories": 310,
+        "catalog": "Випічка",
+        "price": 38,
+        "stock": 37
+    },
+    "Мокачино": {
+        "calories": 210,
+        "catalog": "Кава",
+        "price": 60,
+        "stock": 55
+    },
+    "Нагетси курячі": {
+        "calories": 450,
+        "catalog": "Закуски",
+        "price": 75,
+        "stock": 85
+    },
+    "Подвійний еспресо": {
+        "calories": 6,
+        "catalog": "Кава",
+        "price": 40,
+        "stock": 80
+    },
+    "Піцца 4 сири": {
+        "calories": 1000,
+        "catalog": "Піца",
+        "price": 170,
+        "stock": 20
+    },
+    "Піцца Гавайська": {
+        "calories": 980,
+        "catalog": "Піца",
+        "price": 165,
+        "stock": 22
+    },
+    "Піцца Мʼясна": {
+        "calories": 1100,
+        "catalog": "Піца",
+        "price": 180,
+        "stock": 18
+    },
+    "Піцца Маргарита": {
+        "calories": 800,
+        "catalog": "Піца",
+        "price": 140,
+        "stock": 30
+    },
+    "Піцца Пепероні": {
+        "calories": 950,
+        "catalog": "Піца",
+        "price": 160,
+        "stock": 25
+    },
+    "Сирні палички": {
+        "calories": 430,
+        "catalog": "Закуски",
+        "price": 70,
+        "stock": 70
+    },
+    "Спрайт 0.5л": {
+        "calories": 215,
+        "catalog": "Напої",
+        "price": 35,
+        "stock": 170
+    },
+    "Сік апельсиновий": {
+        "calories": 110,
+        "catalog": "Напої",
+        "price": 40,
+        "stock": 120
+    },
+    "Сік яблучний": {
+        "calories": 105,
+        "catalog": "Напої",
+        "price": 40,
+        "stock": 115
+    },
+    "Фанта 0.5л": {
+        "calories": 220,
+        "catalog": "Напої",
+        "price": 35,
+        "stock": 180
+    },
+    "Цибулеві кільця": {
+        "calories": 390,
+        "catalog": "Закуски",
+        "price": 55,
+        "stock": 75
+    },
+    "Чай з лимоном": {
+        "calories": 20,
+        "catalog": "Чай",
+        "price": 30,
+        "stock": 130
+    },
+    "Чай з мʼятою": {
+        "calories": 15,
+        "catalog": "Чай",
+        "price": 30,
+        "stock": 110
+    },
+    "Чай зелений": {
+        "calories": 1,
+        "catalog": "Чай",
+        "price": 25,
+        "stock": 140
+    },
+    "Чай травʼяний": {
+        "calories": 10,
+        "catalog": "Чай",
+        "price": 30,
+        "stock": 120
+    },
+    "Чай чорний": {
+        "calories": 2,
+        "catalog": "Чай",
+        "price": 25,
+        "stock": 150
+    },
+    "Чізбургер": {
+        "calories": 760,
+        "catalog": "Бургери",
+        "price": 130,
+        "stock": 29
+    }
+}
